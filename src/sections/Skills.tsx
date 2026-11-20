@@ -14,6 +14,7 @@ export default function Skills() {
         { iconUrl: 'icons/typescript.svg', label: 'TypeScript' },
         { iconUrl: 'icons/reactjs.svg', label: 'React.js' },
         { iconUrl: 'icons/nextjs.svg', label: 'Next.js' },
+        { iconUrl: 'icons/vuejs.svg', label: 'Vue.js' },
         { iconUrl: 'icons/php.svg', label: 'PHP' },
         { iconUrl: 'icons/laravel.svg', label: 'Laravel' },
         { iconUrl: 'icons/flutter.svg', label: 'Flutter' },

@@ -29,6 +29,7 @@
             "url_img": "/projects/tautku.jpg",
             "title": "Tautku: Pemendek URL",
             "desc": "Platform SaaS pemendek URL dan monetisasi tautan dengan fitur smart links dan analitik click tracking real-time.",
+            "type": "website",
             "technologies": [
                 {
                     "name": "Next.js",
@@ -42,21 +43,21 @@
             "source": "https://tautku.com"
         },
         {
-            "url_img": "/projects/finote.jpg",
-            "title": "Finote: Catatan Keuangan Digital",
-            "desc": "Finote adalah aplikasi manajemen keuangan dengan mendukung multi-akun, multi-mata uang, serta analisis pengeluaran berbasis visual.",
-            "type": "app",
+            "url_img": "/projects/spmbkalsel.jpg",
+            "title": "Website Rekapitulasi SPMB Kalsel",
+            "desc": "Portal pendataan siswa baru Kalimantan Selatan yang terintegrasi dengan spreadsheet serta sistem pelaporan terpusat.",
+            "type": "website",
             "technologies": [
                 {
-                    "name": "Flutter",
-                    "url_img": "/icons/flutter.svg"
+                    "name": "Next.js",
+                    "url_img": "/icons/nextjs.svg"
                 },
                 {
-                    "name": "Dart",
-                    "url_img": "/icons/dart.svg"
+                    "name": "TypeScript",
+                    "url_img": "/icons/typescript.svg"
                 }
             ],
-            "source": "https://play.google.com/store/apps/details?id=app.kodeari.finote"
+            "source": "https://spmb.bpmpkalsel.web.id"
         },
         {
             "url_img": "/projects/jedain.jpg",
@@ -74,6 +75,23 @@
                 }
             ],
             "source": "https://play.google.com/store/apps/details?id=com.jedain.app"
+        },
+        {
+            "url_img": "/projects/sinartask.jpg",
+            "title": "Sinar Task: Manajemen Tugas",
+            "desc": "Sistem manajemen dan penugasan karyawan dengan Google OAuth, role-based access control (RBAC), serta proteksi Cloudflare.",
+            "type": "website",
+            "technologies": [
+                {
+                    "name": "Next.js",
+                    "url_img": "/icons/nextjs.svg"
+                },
+                {
+                    "name": "TypeScript",
+                    "url_img": "/icons/typescript.svg"
+                }
+            ],
+            "source": "https://sinartask.vercel.app/login"
         }
     ]
 }

@@ -29,6 +29,7 @@
             "url_img": "/projects/tautku.jpg",
             "title": "Tautku: URL Shortener",
             "desc": "SaaS platform for URL shortening and link monetization featuring smart links and real-time click tracking analytics.",
+            "type": "website",
             "technologies": [
                 {
                     "name": "Next.js",
@@ -42,21 +43,21 @@
             "source": "https://tautku.com"
         },
         {
-            "url_img": "/projects/finote.jpg",
-            "title": "Finote: Digital Financial Notes",
-            "desc": "Finote is a financial management application that supports multi-account, multi-currency, and visual expense analysis.",
-            "type": "app",
+            "url_img": "/projects/spmbkalsel.jpg",
+            "title": "South Kalimantan SPMB Recap Website",
+            "desc": "A South Kalimantan student admission data portal integrated with spreadsheets and a centralized reporting system.",
+            "type": "website",
             "technologies": [
                 {
-                    "name": "Flutter",
-                    "url_img": "/icons/flutter.svg"
+                    "name": "Next.js",
+                    "url_img": "/icons/nextjs.svg"
                 },
                 {
-                    "name": "Dart",
-                    "url_img": "/icons/dart.svg"
+                    "name": "TypeScript",
+                    "url_img": "/icons/typescript.svg"
                 }
             ],
-            "source": "https://play.google.com/store/apps/details?id=app.kodeari.finote"
+            "source": "https://spmb.bpmpkalsel.web.id"
         },
         {
             "url_img": "/projects/jedain.jpg",
@@ -74,6 +75,23 @@
                 }
             ],
             "source": "https://play.google.com/store/apps/details?id=com.jedain.app"
+        },
+        {
+            "url_img": "/projects/sinartask.jpg",
+            "title": "Sinar Task: Employee Task System",
+            "desc": "An employee task management system featuring Google OAuth, role-based access control (RBAC), and Cloudflare protection.",
+            "type": "website",
+            "technologies": [
+                {
+                    "name": "Next.js",
+                    "url_img": "/icons/nextjs.svg"
+                },
+                {
+                    "name": "TypeScript",
+                    "url_img": "/icons/typescript.svg"
+                }
+            ],
+            "source": "https://sinartask.vercel.app/login"
         }
     ]
 }
